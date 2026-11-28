@@ -17,6 +17,13 @@ GitHub Pages、Cloudflare Pages、Vercel、Netlify、Hugging Face Spacesなど�
 - [Wayweave — 旅行計画・旅行知識モデル](https://kafka2306.github.io/travel/) `GitHub Pages`
 - [アニメ年別ブラウザ](https://kafka2306.github.io/anime/) `GitHub Pages`
 - [ふるさと納税 上限目安計算ツール](https://kafka2306.github.io/furutsatotax/) `GitHub Pages`
+- [KAFKA2306/articles — 技術記事](https://kafka2306.github.io/articles/) `GitHub Pages`
+- [KAFKA BOOKS — 読書データベース](https://kafka2306.github.io/books/) `GitHub Pages`
+
+## AI・プロンプト
+
+- [Software Factory Control Tower — Agent Resources](https://agent-resources-one.vercel.app/) `Vercel`
+- [Prompt Vault](https://kafka2306.github.io/prompt-vault/) `GitHub Pages`
 
 ## 投資・経済・半導体研究
 
@@ -40,12 +47,17 @@ GitHub Pages、Cloudflare Pages、Vercel、Netlify、Hugging Face Spacesなど�
 
 ## VRChat・3D・クリエイター支援
 
+- [KAFKA2306 キャストイベントカレンダー](https://kafka2306.github.io/cast_event_cal/) `GitHub Pages`
 - [BoothItemManager — BOOTH商品検索](https://kafka2306.github.io/boothitemmanager/) `GitHub Pages`
 - [BoothItemManager — BOOTH商品検索](https://boothitemmanager.pages.dev/) `Cloudflare Pages`
 - [MagicalTexture — 瞳テクスチャ色変換ガイド](https://kafka2306.github.io/magicaltexture/) `GitHub Pages`
 - [MagicalTexture — 瞳テクスチャ色変換アプリ](https://k4fka-magicaltexture.hf.space/) `Hugging Face Spaces`
 - [ヒタイオール — アバター衣装対応希望ランキング](https://kafka2306.github.io/hitaiall/) `GitHub Pages`
 - [ヒタイオール — アバター衣装対応希望ランキング](https://effulgent-pixie-ec7b1e.netlify.app/) `Netlify`
+
+## メディア・YouTube
+
+- [YT3 Audio](https://kafka2306.github.io/yt3/) `GitHub Pages`
 
 ## 公開API・データ
 
