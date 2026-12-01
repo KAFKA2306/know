@@ -43,6 +43,10 @@ F0の高さだけで「好み」を判定しない。物理指標と試聴によ
 - [Qwen公式モデル配布](https://huggingface.co/Qwen)：モデル別の対応条件と使用条件は各モデルカードで確認。
 - [librosa公式ドキュメント](https://librosa.org/doc/latest/index.html)：音響特徴量計測。推定値の誤差は別途評価する。
 
+## 軽量時系列モデル候補
+
+[Granite TSPulse](https://huggingface.co/ibm-granite/granite-timeseries-tspulse-r1) は 1.08M パラメータ、Apache-2.0 の小型時系列モデルで、[論文](https://arxiv.org/abs/2505.13033)は分類・異常検知・補完・類似検索を評価している。金融予測について一次資料で検証できたフィールドテストは **0/3 件**。予測アルファとして扱わず、未検証の研究ベースラインに限定する。なお `puff-2/memory/gemini-links.md` はこの checkout に見つからず、0/3 件の元記録は独立照合できていない。
+
 ## 再確認条件
 
 同じデータセットの比較結果がそろうまでは、推奨モデル・最適なSeed・好みの声質を確定しない。音声の権利・配布条件を満たさない素材は評価データとして公開しない。

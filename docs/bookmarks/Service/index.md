@@ -17,3 +17,7 @@ tags:
 - [Internet Archive（過去のWebページ）](https://web.archive.org/)
 - [VirusTotal（URLの安全性の調査）](https://www.virustotal.com/gui/home/url)
 - [TopCashback](https://www.topcashback.com)
+
+## 地図・外出
+
+- [OpenStreetMap](https://www.openstreetmap.org/)

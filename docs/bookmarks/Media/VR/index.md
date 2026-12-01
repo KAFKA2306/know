@@ -25,3 +25,13 @@ tags:
 - [Modular Avatar](https://modular-avatar.nadena.dev)
 - [UnaSlides（VRChatプレゼンシステム）](https://unagiken.com)
 - [Immersed（VRワークスペース）](https://immersed.com)
+- [ComfyUI Registry（ワークフロー・ノード）](https://registry.comfy.org/)
+- [Civitai（生成モデル・素材）](https://civitai.com/)
+- [Blender Extensions（公式拡張機能）](https://extensions.blender.org/)
+- [Poly Haven（CC0素材）](https://polyhaven.com/)
+- [ambientCG（CC0素材）](https://ambientcg.com/)
+
+## クリエイター向けマーケット・参考
+
+- [BOOTH（作品販売マーケット。自作のBoothItemManagerとは別サービス）](https://booth.pm/en)
+- [Pinterest（ビジュアル参考）](https://www.pinterest.com/)

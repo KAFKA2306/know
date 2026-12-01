@@ -13,6 +13,9 @@ tags:
 - [BIS Data Portal（国際金融・流動性統計）](https://data.bis.org/topics)
 - [SEC EDGAR（米国企業の法定開示）](https://www.sec.gov/edgar/search/)
 - [FRB研究データ（金融環境など）](https://www.federalreserve.gov/econres/economic-research-data.htm)
+- [EDINET（金融庁・日本の法定開示）](https://disclosure2.edinet-fsa.go.jp/)
+- [FINRA Regulation SHO（ルール概要）](https://www.finra.org/rules-guidance/key-topics/short-selling/regulation-sho)
+- [FINRA Market Data（Reg SHO Daily Short Sale Volume・Threshold List）](https://developer.finra.org/catalog)
 
 ## 市場データ・チャート
 
@@ -36,6 +39,17 @@ tags:
 - [Portfolio Visualizer](https://www.portfoliovisualizer.com)
 - [ARK InvestのETF](https://ark-funds.com)
 - [日興アセットマネジメント](https://www.nikkoam.com)
+- [ETF.com（ETF情報・比較）](https://www.etf.com/)
+
+## 市場・業界の調査資料
+
+- [TrendForce（半導体・技術市場調査）](https://www.trendforce.com/)
+- [SemiAnalysis（半導体・AIインフラ調査）](https://semianalysis.com/)
+- [Vast.ai（GPUレンタル市場・価格）](https://vast.ai/)
+
+## 予測市場
+
+- [Polymarket](https://polymarket.com/)
 
 ## 暗号資産
 

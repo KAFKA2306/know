@@ -30,9 +30,7 @@ GitHub Pages、Cloudflare Pages、Vercel、Netlify、Hugging Face Spacesなど�
 - [AAARTS — アルファ探索・執行研究基盤](https://kafka2306.github.io/investor/) `GitHub Pages`
 - [AAARTS — 証拠・研究ダッシュボード](https://kafka2306.github.io/investor2/) `GitHub Pages`
 - [半導体決算・財務データ研究基盤](https://kafka2306.github.io/semiconductor-earnings-model/) `GitHub Pages`
-- [米国雇用統計ダッシュボード](https://kafka2306.github.io/nonfarmpayroll/) `GitHub Pages`
 - [日経225 季節性・バリュエーション分析](https://kafka2306.github.io/nk225seasonality/) `GitHub Pages`
-- [ビットコイン現物・先物ベーシス分析](https://kafka2306.github.io/option/) `GitHub Pages`
 - [NVII カバードコール戦略分析](https://kafka2306.github.io/NVII/) `GitHub Pages`
 
 ## ゲーム
@@ -51,7 +49,6 @@ GitHub Pages、Cloudflare Pages、Vercel、Netlify、Hugging Face Spacesなど�
 - [BoothItemManager — BOOTH商品検索](https://kafka2306.github.io/boothitemmanager/) `GitHub Pages`
 - [BoothItemManager — BOOTH商品検索](https://boothitemmanager.pages.dev/) `Cloudflare Pages`
 - [MagicalTexture — 瞳テクスチャ色変換ガイド](https://kafka2306.github.io/magicaltexture/) `GitHub Pages`
-- [MagicalTexture — 瞳テクスチャ色変換アプリ](https://k4fka-magicaltexture.hf.space/) `Hugging Face Spaces`
 - [ヒタイオール — アバター衣装対応希望ランキング](https://kafka2306.github.io/hitaiall/) `GitHub Pages`
 - [ヒタイオール — アバター衣装対応希望ランキング](https://effulgent-pixie-ec7b1e.netlify.app/) `Netlify`
 

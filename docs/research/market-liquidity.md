@@ -62,6 +62,14 @@ type: knowledge
 - 調達案件が同条件の市場価格で成立するなら「量的な買い手不足」という主張を修正する。
 - 公式決算と発行資料が欠ける案件について、噂・動画の主張を確定事実として記載しない。
 
+## 投資リスク・校正メモ
+
+以下の数値は依頼時に提示された内部メモの記載値で、元ファイル `puff-2/memory/gemini-links.md` はこの checkout に存在せず、評価台帳も独立照合できていない。再利用時は元データ・期間・計算方法を確認する。
+
+- **Analysts Scorecard V3.1:** 単一株のアナリスト／方向性を使う Layer 3 は **NO-GO、配分 0%**。提示値では MAE が 4.35% から 11.99% に悪化し、net alpha は -6.82%。コアはパッシブ指数の Layer 1+2（`BOOK_BROWNE_PERMANENT`）に置く。
+- **月次市場校正:** TLT 81.27 を Soros ledger と照合する校正基準として記録する。日付・価格調整方法が確認できるまでは、現在値や目標価格として扱わない。
+- **Alphabet / Gemini 影響監視:** 2026-12-01 の価格改定確認を起点とし、[Gemini API 料金表](https://aistudio.google.com/docs/pricing?auto_signin=false)の価格適用日を追う。現行ページの表示では一部料金が 2027-01-01 に変更予定。2027-02-03 は Q4 決算の確認マイルストーンとして記録し、日程は[Alphabet IR](https://abc.xyz/investor/)で公式確認する。
+
 **次の判断：** まず「信用市場全体」と「AI/データセンター案件」、「消費全体」と「高所得層」を独立に追跡し、両者をつなぐ前に反証を試す。
 
 関連：[米国電力供給](../dev/deepdive/us-electricity-supply.md) · [公開中の市場資料](../bookmarks/Finance/Market/index.md)
