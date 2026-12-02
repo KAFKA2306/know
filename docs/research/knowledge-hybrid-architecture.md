@@ -41,6 +41,12 @@ task hybrid:query -- --subject yt3/byosan/cadence --include-history --json
 
 検索の回収成功は主張の正確性を意味しない。6問のうちQ2〜Q4は独立したライブ証跡ではなく、Q6は訂正処理そのものの実験ではなかった。この台帳の検証可能性と将来の訂正チェーンは本リポジトリでテストするが、外部サービスや別プロジェクトの記載をライブ検証したとは扱わない。
 
+## 動的知能配分の記録例
+
+2026年12月2日、Kafstylerは固定モデル・役割対応ではなく、仕事の目的・受入条件・資源範囲と進捗に応じてモデルと実行担当を動的に選び、チェックポイントを残して引き継ぐ規則を採用した。この判断と適用条件はイベント `kafstyler-dynamic-intelligence-allocation-2026-12-02` として `data/knowledge_events.jsonl` に記録している。[^kafstyler-allocation]
+
+Antigravity `/swarm` の待機・モデル切替・枠枯渇時の停止動作は確認できるが、別ハーネス間の枯渇前自動引き継ぎは同ページで確認できない。枯渇前の移譲はプラットフォームの暗黙動作に頼らず、明示したKafstyler・調整役の規則に従う。[^antigravity-swarm]
+
 ## Graphiti採否を再検討する条件
 
 次の4条件をすべて、同一の6問・同一のソース断面・同一の時点で実測できた場合に限り、Graphiti採否を覆す。
@@ -57,3 +63,5 @@ task hybrid:query -- --subject yt3/byosan/cadence --include-history --json
 - 機械可読イベント契約: `ontology/knowledge-event.schema.json`。
 
 [^item49]: Item #49評価報告 `/tmp/item49-graphiti-eval/report.md` の記載。Q2〜Q4の過去会話由来の事実は本記事でも未検証として区別する。
+[^kafstyler-allocation]: [Kafstyler canonical commit `e56f206`](https://github.com/KAFKA2306/kafstyler/commit/e56f2068a3adf853156864398321865074d5e298)。
+[^antigravity-swarm]: [Antigravity `/swarm` docs](https://antigravity.google/docs/swarm/)（待機、モデル選択、枠枯渇時の挙動）および[利用枠の説明](https://antigravity.google/docs/plans/)（利用可能容量に応じた制限）。
