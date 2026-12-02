@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/KAFKA2306/know/main/ontology/experiment-outcome.schema.json",
+  "title": "Humanity Observatory and yt3 experiment outcome record",
+  "description": "Append-only, source-linked observations for product/channel format and experiment outcomes.",
+  "type": "object",
+  "required": [
+    "schema_version", "record_id", "recorded_at", "product_id", "channel_id",
+    "format_id", "format_version_id", "experiment_id", "experiment_version_id",
+    "publication_id", "published_at", "observed_at", "hypothesis", "changed_variable",
+    "comparison", "sample", "measurement_window", "metrics", "confounders",
+    "data_gaps", "interpretation", "confidence", "sources"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "record_id": {"type": "string", "minLength": 1},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "supersedes": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "product_id": {"type": "string", "minLength": 1},
+    "channel_id": {"type": ["string", "null"], "minLength": 1},
+    "format_id": {"type": ["string", "null"], "minLength": 1},
+    "format_version_id": {"type": ["string", "null"], "minLength": 1},
+    "experiment_id": {"type": ["string", "null"], "minLength": 1},
+    "experiment_version_id": {"type": ["string", "null"], "minLength": 1},
+    "publication_id": {"type": ["string", "null"], "minLength": 1},
+    "published_at": {"type": ["string", "null"], "format": "date-time"},
+    "observed_at": {"type": "string", "format": "date-time"},
+    "hypothesis": {"type": ["string", "null"]},
+    "changed_variable": {"type": ["string", "null"]},
+    "comparison": {
+      "type": ["object", "null"],
+      "properties": {
+        "kind": {"type": "string", "enum": ["control", "baseline", "matched_cohort", "none", "unknown"]},
+        "reference_id": {"type": ["string", "null"]},
+        "description": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "sample": {
+      "type": ["object", "null"],
+      "properties": {
+        "n": {"type": ["integer", "null"], "minimum": 0},
+        "unit": {"type": ["string", "null"]},
+        "exposure": {"type": ["number", "null"], "minimum": 0},
+        "exposure_unit": {"type": ["string", "null"]},
+        "definition": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "measurement_window": {
+      "type": ["object", "null"],
+      "required": ["start", "end"],
+      "properties": {
+        "start": {"type": ["string", "null"], "format": "date-time"},
+        "end": {"type": ["string", "null"], "format": "date-time"},
+        "label": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["metric_id", "value", "unit", "sources"],
+        "properties": {
+          "metric_id": {"type": "string", "minLength": 1},
+          "value": {"type": ["number", "integer", "string", "null"]},
+          "unit": {"type": ["string", "null"]},
+          "numerator": {"type": ["number", "integer", "null"]},
+          "denominator": {"type": ["number", "integer", "null"]},
+          "sources": {"$ref": "#/$defs/sources"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "confounders": {"type": "array", "items": {"type": "string"}},
+    "data_gaps": {"type": "array", "items": {"type": "string"}},
+    "interpretation": {"type": ["string", "null"]},
+    "confidence": {"type": "string", "enum": ["high", "medium", "low", "unassessed"]},
+    "sources": {"$ref": "#/$defs/sources"}
+  },
+  "$defs": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "url", "retrieved_at"],
+        "properties": {
+          "source_id": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "format": "uri"},
+          "published_at": {"type": ["string", "null"], "format": "date-time"},
+          "retrieved_at": {"type": "string", "format": "date-time"},
+          "locator": {"type": ["string", "null"]},
+          "sha256": {"type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
