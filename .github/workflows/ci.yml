@@ -25,10 +25,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install --disable-pip-version-check mkdocs-material pyyaml jsonschema
+      - run: python -m pip install --disable-pip-version-check mkdocs-material pyyaml jsonschema pytest
       - name: Validate article schema and starter
         run: |
           python scripts/validate_knowledge_schema.py
+          python scripts/knowledge_hybrid.py validate
+          python -m pytest -q
           cd templates/evidence-contract-starter
           python -m unittest test_validator
       - run: mkdocs build --strict

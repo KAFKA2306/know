@@ -24,7 +24,6 @@ type: index
 | 調べること | 記事で確かめられる判断 |
 | --- | --- |
 | [Mission 7: 形式・実験の成果注釈](mission7-outcome-annotations.md) | 出典付きの公開成果を追記し、比較可能性と不確実性を保つ |
-| [Mission 5: 不成立・再提案不要レジストリ](mission5-disproof-registry.md) | 失敗と未実行を区別し、証拠が変わる再開条件を残す |
 
 ## 文明の進歩と人間のボトルネック
 
@@ -42,3 +41,10 @@ type: index
 | [再使用ロケット](../dev/deepdive/reusable-launch-evidence.md) | 打上げ実績と、機体・段の再使用の証拠を区別する |
 
 複数のリポジトリで判断の根拠を残すには、[根拠の記録と検証の導入ガイド](../services/evidence-contract-integration.md)を参照してください。どの記事も、過去の判断をそのまま現在の事実と読み替えないでください。
+
+## 知識基盤
+
+| 判断 | 確認すること |
+| --- | --- |
+| [Mission 5: 失敗・未実行・採否レジストリ](mission5-disproof-registry.md) | 過去ケースの根拠を区別し、Graphiti採否と再検討する4条件を記録 |
+| [Lightweight Hybrid知識基盤](knowledge-hybrid-architecture.md) | 出典・有効期間・訂正関係を持つイベントの保存と検索 |

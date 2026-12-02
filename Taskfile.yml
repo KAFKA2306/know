@@ -6,7 +6,16 @@ tasks:
     cmd: uv run mkdocs serve
 
   build:
-    desc: Validate knowledge schema and build static site
+    desc: Validate knowledge schemas and build static site
     cmds:
       - uv run python scripts/validate_knowledge_schema.py
+      - uv run python scripts/knowledge_hybrid.py validate
       - uv run mkdocs build --strict
+
+  hybrid:validate:
+    desc: Validate temporal knowledge events
+    cmd: uv run python scripts/knowledge_hybrid.py validate
+
+  hybrid:query:
+    desc: Query temporal knowledge events without an LLM
+    cmd: uv run python scripts/knowledge_hybrid.py query {{.CLI_ARGS}}
